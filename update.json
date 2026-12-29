@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "6.32",
-  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.32/Translator-ZH-EN-HE-v6.32.apk",
+  "versionCode": 84,
+  "versionName": "6.33",
+  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.33/Translator-ZH-EN-HE-v6.33.apk",
   "notes": "中文在线识别关闭不用（中文离线）；希语Speechmatics在线+混元翻译；密钥清洗去空格引号；服务器错误原文进诊断。默认离线",
-  "sha256": "0e3dcc000dd143823eab146d4a09fa3e0536ca792b2732fb56b63bbbe7e6b91e"
+  "sha256": "0b416a628a20d52b3bf13578598de1438ce572ddea809ea093fc0e88e364b02d"
 }

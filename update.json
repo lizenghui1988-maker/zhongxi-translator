@@ -2,6 +2,6 @@
   "versionCode": 85,
   "versionName": "6.34",
   "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.34/Translator-ZH-EN-HE-v6.34.apk",
-  "notes": "在线开关自检双引擎；混元每定稿必调用；中文在线识别关闭；默认离线失败回退",
-  "sha256": "18e076c21cfabc9adf131f63438dbda1ee1e9b70d17cfd95fae91e0597e1d81e"
+  "notes": "在线自检双引擎；Speechmatics EU/US/AU/Global自动试；混元6站点；中文在线关闭；默认离线",
+  "sha256": "6d02b25b509288b044792218faf82c328ddc5d530c85de308518ac52de8da376"
 }

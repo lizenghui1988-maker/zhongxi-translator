@@ -1,1 +1,1 @@
-{"versionCode": 70, "versionName": "6.19", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.19/Translator-ZH-EN-HE-v6.19.apk", "notes": "中文电视剧不再误判成希语长气泡，希语尾窗合并去重", "sha256": "01842342a34b65637deafb579ff7422a83e5efb1ca0cd95c5bbc85fef4026db8"}
+{"versionCode": 71, "versionName": "6.20", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.20/Translator-ZH-EN-HE-v6.20.apk", "notes": "工地AI降噪（GTCRN内置，默认开，设置可关）", "sha256": "b26aa3235601dfa177f08f9f51dbc360dcc3d66ec3fb7cb400af9e1a9a728684"}

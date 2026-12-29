@@ -1,1 +1,1 @@
-{"versionCode": 69, "versionName": "6.18", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.18/Translator-ZH-EN-HE-v6.18.apk", "notes": "点开始首句不漏头，流式识别提速，术语泄漏清理", "sha256": "8d253158a0e011de1ef59240a03c9244b57d09fd6898678c6a24f7ccbc42d039"}
+{"versionCode": 70, "versionName": "6.19", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.19/Translator-ZH-EN-HE-v6.19.apk", "notes": "中文电视剧不再误判成希语长气泡，希语尾窗合并去重", "sha256": "01842342a34b65637deafb579ff7422a83e5efb1ca0cd95c5bbc85fef4026db8"}

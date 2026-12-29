@@ -1,8 +1,7 @@
 {
   "versionCode": 82,
   "versionName": "6.31",
-  "url": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.31/Translator-ZH-EN-HE-v6.31.apk",
-  "sha256": "d9d4f83f2b757060c16c854c3690778ef1b9ecb20c808925ea6e3d3d8ebeaca5",
-  "notes": "修复混元在线401（国内站域名+四站点自动切换）、在线三引擎诊断分开记录、腾讯识别改近1:1发送、队列崩溃防御",
-  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.30/Translator-ZH-EN-HE-v6.30.apk"
+  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.31/Translator-ZH-EN-HE-v6.31.apk",
+  "notes": "修复混元401国内站域名+四站点切换；在线三引擎诊断分开；假希语短泡收紧；在线/离线开关移到对话页顶部；队列崩溃防御。默认离线",
+  "sha256": "0ba289b356e15b80ffc65fbce1be13528856527cd4c7e5a7ded6687d1d401c9b"
 }

@@ -1,1 +1,1 @@
-{"versionCode": 75, "versionName": "6.24", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.24/Translator-ZH-EN-HE-v6.24.apk", "notes": "快一点不再转成快1点；翻译排队时原文优先出字；重复气泡合并", "sha256": "88a82f38b7551dce86b0a3c90a63ead319bd47d54628dfd9f6c1d0662e0d090b"}
+{"versionCode": 76, "versionName": "6.25", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.25/Translator-ZH-EN-HE-v6.25.apk", "notes": "连续录音气泡衔接：段首预滚加长、重复头模糊去除、定稿少一次串行解码", "sha256": "0b420805aa994739fbed91a4f1d451e565bb1b20a810985e74d4be8c75d2e925"}

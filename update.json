@@ -1,1 +1,1 @@
-{"versionCode": 72, "versionName": "6.21", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.21/Translator-ZH-EN-HE-v6.21.apk", "notes": "识别提速：首字更早、300ms出字节奏、长句窗口缩短、句译提前", "sha256": "6cfe95b3ffa8c7e071ffca562d53c0bbeb2a1e0f20b07ba73254cfd246f80719"}
+{"versionCode": 73, "versionName": "6.22", "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.22/Translator-ZH-EN-HE-v6.22.apk", "notes": "南通话等方言不再误判希语：方言嫌疑自动Qwen复核改判中文", "sha256": "dad3ec71018e3854df1ee802dd88b93029f6a6fb9c2e51fe7d90cf40e1118f78"}

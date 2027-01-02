@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "6.37",
-  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.37/Translator-ZH-EN-HE-v6.37.apk",
-  "notes": "词卡跟读：听发音后录自己声音回放对比，离线希语识别检查；283条词卡加拉丁拼音标重音",
-  "sha256": "633e7b129edcfc939ea32a96a3747c2459e8044569a1bdf3650cd02b831b2ab6"
+  "versionCode": 89,
+  "versionName": "6.38",
+  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.38/Translator-ZH-EN-HE-v6.38.apk",
+  "notes": "全面回归修复：真人短希语不被吞、在线鉴权熔断与连接超时、混元译文脚本门、词卡拼音搜索、跟读竞态；不换模型",
+  "sha256": "57d0a2a4368c7210f408beeb13c208447d6b7163f11ac2591b14628371eb751b"
 }

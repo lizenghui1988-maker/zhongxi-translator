@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "6.38",
-  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.38/Translator-ZH-EN-HE-v6.38.apk",
-  "notes": "全面回归修复：真人短希语不被吞、在线鉴权熔断与连接超时、混元译文脚本门、词卡拼音搜索、跟读竞态；不换模型",
-  "sha256": "57d0a2a4368c7210f408beeb13c208447d6b7163f11ac2591b14628371eb751b"
+  "versionCode": 90,
+  "versionName": "6.39",
+  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.39/Translator-ZH-EN-HE-v6.39.apk",
+  "notes": "YouTube连播修复：短句不被长句堵、气泡闪烁重叠、说话人跳变、暂停残留占位、在线译文重复与人名守卫；不换模型",
+  "sha256": "4b5eab3b69f22529785d312b827d0d70621d43c7f802884d1bae642dfd8fcb5b"
 }

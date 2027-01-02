@@ -1,7 +1,1 @@
-{
-  "versionCode": 90,
-  "versionName": "6.39",
-  "apkUrl": "https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.39/Translator-ZH-EN-HE-v6.39.apk",
-  "notes": "YouTube连播修复：短句不被长句堵、气泡闪烁重叠、说话人跳变、暂停残留占位、在线译文重复与人名守卫；不换模型",
-  "sha256": "4b5eab3b69f22529785d312b827d0d70621d43c7f802884d1bae642dfd8fcb5b"
-}
+{"apkUrl":"https://github.com/lizenghui1988-maker/zhongxi-translator/releases/download/v6.40/Translator-ZH-EN-HE-v6.40.apk","notes":"中文连播修复：年份数字、术语表泄漏、气泡叠影、翻译排队、占位、说话人；新增同传/字幕（YouTube/TikTok悬浮字幕+译文朗读，内录捕获不到切麦克风）；不换模型","sha256":"ca96fd618d46a13822461321e6b9c1f6787f4d938eeb9d565ad870ca70aff731","versionCode":91,"versionName":"6.40"}
